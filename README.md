@@ -8,9 +8,9 @@ The following sections describe the data and code included in this repository an
 
 # Repository Structure
 
-├─ kinematic_kinetic_analysis.ipynb &nbsp;&nbsp;&nbsp; Code for the analysis of kinematic and kinetic features (Section 3.1).
+├─ kinematic_kinetic_analysis.ipynb &nbsp;&nbsp;&nbsp; Code for the analysis of kinematic and kinetic features.
 
-├─ coordination_analysis.ipynb &nbsp;&nbsp;&nbsp; Code for mFPCA and the analysis of inter-limb coordination features (Section 3.2).
+├─ coordination_analysis.ipynb &nbsp;&nbsp;&nbsp; Code for mFPCA and the analysis of inter-limb coordination features.
 
 ├─ dataset ─ mat ─ cv_data.mat &nbsp;&nbsp;&nbsp; Kinematic and kinetic feature data. X contains nine biomechanical features for each pitcher (Pitchers × Features), and Y contains the corresponding mean ball velocities (mph). The columns of X correspond to stride length, pivot leg GRF, stride leg GRF, knee angle change, normalized trunk rotation velocity, forward trunk tilt, lateral trunk tilt, shoulder joint movement (SJM), and maximum external rotation (MER), respectively.
 
